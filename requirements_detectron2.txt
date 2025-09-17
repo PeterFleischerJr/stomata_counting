@@ -1,0 +1,20 @@
+# Core scientific stack
+numpy
+pandas
+scipy
+matplotlib
+scikit-image
+opencv-python
+Pillow
+
+# PyTorch + Detectron2 (install Detectron2 matching your CUDA/PyTorch, see: https://detectron2.readthedocs.io/ )
+torch
+torchvision
+# Example: pip install 'git+https://github.com/facebookresearch/detectron2.git'
+
+# GUI
+tk
+
+# Other utilities
+pyyaml
+tqdm
